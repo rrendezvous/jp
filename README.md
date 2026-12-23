@@ -4,6 +4,8 @@ A modern, interactive Japanese learning companion web application designed to he
 
 ![License](https://img.shields.io/badge/license-ISC-blue.svg)
 
+![Flashcards](docs/01-flashcards.webp)
+
 ## 🌟 Features
 
 ### 📚 Flashcards
@@ -74,3 +76,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 ## 📄 License
 
 This project is licensed under the ISC License.
+
+## My role
+
+I developed NihoNotes: the flashcards, quizzes, dialogues and the light and dark themes. Built in February 2026.
